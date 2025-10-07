@@ -1,0 +1,144 @@
+AudioClass {
+ sounds {
+  SoundClass {
+   id 5129
+   name "SOUND_BOLLARD_UP"
+   version 5
+   tl 134 -107
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 3090
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB 1
+   outState 48139
+   outStatePort 181255
+  }
+  SoundClass {
+   id 6153
+   name "SOUND_BOLLARD_DOWN"
+   version 5
+   tl 134.55 27.6
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 4114
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB 1
+   outState 48139
+   outStatePort 181255
+  }
+ }
+ mixers {
+  MixerClass {
+   id 48139
+   name "OutputState 47"
+   version 4
+   tl 389.85 -20.7
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass connections {
+     id 181255
+     links {
+      ConnectionClass connection {
+       id 6153
+       port 65
+      }
+      ConnectionClass connection {
+       id 5129
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    524288 0
+   }
+   path "{B764D803219C775E}Sounds/FinalMix.afm"
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "Music" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb" "VON_Reverb" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "UI" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin"
+   }
+  }
+ }
+ shaders {
+  ShaderClass {
+   id 3090
+   name "Shader_up"
+   version 5
+   tl -108 -98
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 1028
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass {
+   id 4114
+   name "Shader_down"
+   version 5
+   tl -94.9 39.75
+   ins {
+    ConnectionsClass connections {
+     id 64
+     links {
+      ConnectionClass connection {
+       id 2052
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+ }
+ banks_local {
+  BankLocalClass {
+   id 1028
+   name "Bank_up"
+   version 7
+   tl -365.7 -64.4
+   Volume -18
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{A48BC16E4FDE09E5}Sounds/Bollard/Samples/bollard_up_quiet.wav"
+    }
+   }
+  }
+  BankLocalClass {
+   id 2052
+   name "Bank_down"
+   version 7
+   tl -368 52
+   Volume -18
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{ABB627141FA7DA6C}Sounds/Bollard/Samples/bollard_down.wav"
+    }
+   }
+  }
+ }
+ version 1
+}

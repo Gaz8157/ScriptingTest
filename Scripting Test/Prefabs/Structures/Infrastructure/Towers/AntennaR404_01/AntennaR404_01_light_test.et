@@ -1,0 +1,21 @@
+GenericEntity : "{9E34EB64F298D7D9}Prefabs/Structures/Core/LightSourceVisualization_base.et" {
+ ID "5A0283818DC75DC0"
+ components {
+  GAZ_SimpleToggleComponent "{6676C818406ADAE1}" {
+   m_StartOn 1
+   m_Period 0.2
+  }
+  LightSourceVisualizationObject "{5A02839A0D5BE210}" {
+   Size 3.743
+   Color 1 0.075 0.075 1
+   LV 20
+  }
+  SCR_DestructionMultiPhaseComponent "{5AC2A871450C4A42}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+  }
+  RplComponent "{5AC2A87086509090}" : "{3B686EF5E3C610B9}Prefabs/Props/Core/DestructionMultiPhase_Rpl_Base.ct" {
+  }
+  Hierarchy "{6676C81FA062A9DA}" {
+  }
+ }
+ coords 1011.659 66.545 2678.18
+}

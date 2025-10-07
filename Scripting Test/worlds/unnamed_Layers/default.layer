@@ -1,0 +1,262 @@
+$grp GenericEntity {
+ {
+  components {
+   GAZ_ElevatorComponent "{6684A15700871413}" {
+    m_aFloorOffsets {
+     0 0 0 0 6 0
+    }
+    m_fSecondsPerFloor 10
+    m_fEasePower 5
+    m_fDoorWaitMaxCfg 3
+    m_fRequestCooldown 2
+   }
+   MeshObject "{6684A14182239820}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{6684A1418A4416E6}" {
+    ResponseIndex "Normal"
+    ModelGeometry 1
+    Static 1
+   }
+   ActionsManagerComponent "{6686A16961B67AE2}" {
+    ActionContexts {
+     UserActionContext "{6686A169698226F8}" {
+      ContextName "elevatorpanel"
+      Position PointInfo "{6686A16904CD72B6}" {
+      }
+      Radius 2
+     }
+    }
+    additionalActions {
+     GAZ_ElevatorPanelAction "{6686A1697016028F}" {
+      ParentContextList {
+       "elevatorpanel"
+      }
+      UIInfo UIInfo "{6686A1690D9D2D9C}" {
+       Name "Activate"
+      }
+      m_bLoopAction 0
+      m_bSameVehicleOnly 0
+      m_TargetFloor 1
+     }
+    }
+   }
+   RplComponent "{6684A14EC953B529}" {
+   }
+   Hierarchy "{6684E0B7E71BA3B4}" {
+   }
+  }
+  coords 124.502 1.525 139.69
+ }
+ {
+  components {
+   MeshObject "{6684A141495DCC0A}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{6684A14151C147E6}" {
+    ModelGeometry 1
+    Static 1
+   }
+   ActionsManagerComponent "{6684A14DE1C3EF1D}" {
+    ActionContexts {
+     UserActionContext "{6684A14DE0CE103C}" {
+      ContextName "elevatorpanel"
+      Position PointInfo "{6684A14DFB402C83}" {
+      }
+      Radius 2
+     }
+    }
+    additionalActions {
+     GAZ_ElevatorPanelAction "{6684A14D8296AAB5}" {
+      ParentContextList {
+       "elevatorpanel"
+      }
+      UIInfo UIInfo "{6684A1574981DDF0}" {
+       Name "Interact"
+      }
+      m_bLoopAction 0
+      m_bSameVehicleOnly 0
+      m_TargetFloor 1
+     }
+    }
+   }
+   RplComponent "{6684A141C1E262D3}" {
+   }
+  }
+  coords 123.46 1.493 140.756
+ }
+ TestBollard1 {
+  components {
+   SCR_TriggerSoundComponent "{668C3C84135E783B}" {
+    Filenames {
+     "{37E2635DE843A93F}Sounds/Bollard/BollardSounds.acp" "{37E2635DE843A93F}Sounds/Bollard/BollardSounds.acp"
+    }
+    Events {
+     SoundEventInfoClass "{668C3C8418A5518D}" {
+     }
+    }
+    OnFrameUpdate 1
+   }
+   GAZ_BollardComponent "{66869AD8E2F69CB3}" {
+    m_SpeedUp 0.3
+    m_SpeedDown 0.4
+   }
+   GAZ_BollardSoundHelper "{668C3C871266B733}" {
+    m_sSoundEventUp "SOUND_BOLLARD_UP"
+    m_sSoundEventDown "SOUND_BOLLARD_DOWN"
+   }
+   GAZ_MovementSoundComponent "{668C3C873CE05D4B}" {
+    m_SoundVolume 1
+    m_bDebug 1
+   }
+   MeshObject "{66869AD8C71C2ABC}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8EFF3AE60}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8EAE0CFF6}" {
+   }
+   Hierarchy "{66869AD88938E5E9}" {
+   }
+  }
+  coords 139.849 0.841 140.226
+ }
+ TestBollard2 {
+  components {
+   GAZ_BollardComponent "{66869AD8E7AD4BBE}" {
+    m_SpeedUp 0.3
+    m_SpeedDown 0.4
+   }
+   MeshObject "{66869AD8CABB0569}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8F09F39A1}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8F2B15228}" {
+   }
+   Hierarchy "{66869AD88A9B8A32}" {
+   }
+  }
+  coords 137.373 0.687 139.859
+ }
+ TestBollard3 {
+  components {
+   GAZ_BollardComponent "{66869AD8E926CDA6}" {
+    m_SpeedUp 1
+    m_SpeedDown 1
+   }
+   MeshObject "{66869AD8CD0E7E9C}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8FD7E7429}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8FB8204EC}" {
+   }
+   Hierarchy "{66869AD88C398474}" {
+   }
+  }
+  coords 135.06 0.643 141.038
+ }
+ ControlPanelMain {
+  components {
+   GAZ_MultiBollardControlPanel "{66869AD8AE5E579E}" {
+    m_BollardNames {
+     "TestBollard1" "TestBollard2" ""
+    }
+    m_RequiredLevel 2
+   }
+   MeshObject "{66869AD8A59A0162}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD90635C3C8}" {
+    ModelGeometry 1
+    Static 1
+   }
+   ActionsManagerComponent "{66869AD91114E846}" {
+    ActionContexts {
+     UserActionContext "{66869AD9101AE45E}" {
+      ContextName "ControlPanel"
+      Position PointInfo "{66869AD9183E61AB}" {
+      }
+      Radius 2
+     }
+    }
+    additionalActions {
+     GAZ_MultiBollardControlAction "{6686A16AB00CD4C4}" {
+      ParentContextList {
+       "ControlPanel"
+      }
+      UIInfo UIInfo "{6686A16AB6725A6F}" {
+       Name "Activate"
+      }
+      m_bLoopAction 0
+      m_bSameVehicleOnly 0
+     }
+    }
+   }
+   RplComponent "{66869AD90B3BABD6}" {
+   }
+   Hierarchy "{66869AD90D327D0F}" {
+   }
+  }
+  coords 141.723 1 144.555
+ }
+}
+SCR_UISoundEntity : "{292486B7CA9C67BE}Prefabs/World/Game/UISoundEntity.et" {
+ coords 143.247 1 141.704
+}
+$grp GenericEntity : "{2D2A6513AE3AD962}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LampStreet_E_01_4m_Flicker.et" {
+ {
+  coords 122.625 0 125.733
+ }
+ {
+  components {
+   ActionsManagerComponent "{6676C817DD5515A8}" {
+    ActionContexts {
+     UserActionContext "{6676C817DFE69ED2}" {
+      Radius 2
+      Height 0
+      LineOfSightCheck 0
+     }
+    }
+    additionalActions {
+     GAZ_LightToggleAction "{6676C817E1C03920}" {
+      VisibilityRange 2.5
+     }
+    }
+    AllowCrossHierarchy 1
+   }
+  }
+  coords 123.134 0 134.482
+ }
+}
+GenericEntity : "{434AFBBE90F2B078}Prefabs/Sounds/Environment/AmbientSounds_Everon.et" {
+ coords 142.384 1 140.681
+}
+SoundWorld : "{8A8604E158704937}Prefabs/Sounds/SoundWorld/SoundWorld_Eden.et" {
+ coords 142.56 1 139.54
+}
+SCR_SoundManagerEntity : "{8DA7881467F7628A}Prefabs/Sounds/SoundManager.et" {
+ coords 142.191 1 142.43
+}
+GenericEntity : "{E4C8B13650D1325F}Prefabs/Items/Demining/Card/ClearanceCard_Level2.et" {
+ coords 137.279 1 146.8
+}
+LightEntity : "{E6B33070592A7E8D}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LightPrefabs/LampStreet_E_01_light_flicker.et" {
+ coords 106.422 7.162 128.087
+ angleX 0
+}
+$grp GenericEntity : "{F1C51AD57EBDA846}Prefabs/Items/Demining/Card/ClearanceCardLevel1.et" {
+ {
+  coords 118.431 1 140.152
+ }
+ {
+  coords 138.421 1 146.825
+ }
+}

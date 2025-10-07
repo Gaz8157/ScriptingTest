@@ -1,0 +1,8 @@
+GameProject {
+ ID "ScriptingTest"
+ GUID "660F50EF480856EB"
+ TITLE "Scripting Test"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

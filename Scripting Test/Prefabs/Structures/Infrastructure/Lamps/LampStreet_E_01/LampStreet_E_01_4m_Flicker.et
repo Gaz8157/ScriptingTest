@@ -1,0 +1,50 @@
+GenericEntity : "{A8ED7A6D06051194}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LampStreet_E_01_4m_base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  GAZ_SimpleToggleComponent "{6676E6A07A824A44}" {
+  }
+  ActionsManagerComponent "{6676C817DD5515A8}" {
+   ActionContexts {
+    UserActionContext "{6676C817DFE69ED2}" {
+     UIInfo UIInfo "{6676C817E2D35FD3}" {
+      Name "Default"
+     }
+     ContextName "default"
+     Position PointInfo "{6676C817EA6044B9}" {
+      Offset 0 1.0594 0
+     }
+     Radius 1.5
+     LineOfSightCheck 1
+     "Display UI At Reference Point" 1
+    }
+   }
+   additionalActions {
+    GAZ_LightToggleAction "{6676C817E1C03920}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{6676C8179AF3332A}" {
+      Name "Toggle Light"
+     }
+    }
+   }
+  }
+ }
+ {
+  GameEntity : "{A76E82E2A746C3D3}Prefabs/Structures/Infrastructure/Lamps/LampStreet_E_01/LightPrefabs/LampStreet_E_01_glass.et" {
+   ID "6676C81C018F0F29"
+   coords 0 3.79 0
+   {
+    LightEntity {
+     ID "55AB017249B346E6"
+     components {
+      GAZ_SimpleToggleComponent "{6676C81E546E34E5}" {
+       m_StartOn 1
+       m_Period 0.9
+      }
+     }
+    }
+   }
+  }
+ }
+}

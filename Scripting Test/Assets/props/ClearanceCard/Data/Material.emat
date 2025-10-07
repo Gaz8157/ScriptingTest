@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{AA1C41DA46252BB9}Assets/props/ClearanceCard/Data/textures/Material.001_BCR.edds"
+ NMOMap "{92C4FA489F527927}Assets/props/ClearanceCard/Data/textures/Material.001_NMO.edds"
+}

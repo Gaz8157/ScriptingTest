@@ -1,0 +1,34 @@
+SCR_DestructibleBuildingEntity {
+ ID "6684A140EF70D926"
+ components {
+  GAZ_ElevatorComponent "{6684A1405A830CA9}" {
+  }
+  MeshObject "{6684A14045083A88}" {
+   Object "{F0F212D178121B42}Assets/Structures/Lift/ScifiLift.xob"
+  }
+  RigidBody "{6684A1404F96E1F4}" {
+  }
+  ActionsManagerComponent "{6684A14078E661A9}" {
+   ActionContexts {
+    UserActionContext "{6684A1407BE6B83C}" {
+     UIInfo UIInfo "{6684A1407D6C8A6C}" {
+      Name "default"
+     }
+     ContextName "default"
+     Position PointInfo "{6684A140026FB2C4}" {
+      Offset -5.7458 6.1347 -11.2939
+     }
+    }
+   }
+   additionalActions {
+    GAZ_ElevatorPanelAction "{6684A14019AD4A5A}" {
+     ParentContextList {
+      "default"
+     }
+     m_bUseCall 1
+    }
+   }
+  }
+ }
+ coords 9.811 13.558 -22.507
+}

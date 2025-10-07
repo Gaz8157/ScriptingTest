@@ -1,0 +1,33 @@
+LightEntity : "{C274EE54AB618B04}Prefabs/Structures/Core/Lamp_LightEntity_base.et" {
+ ID "553869DAB190363F"
+ components {
+  GAZ_SimpleToggleComponent "{6676C818247E198B}" {
+   m_StartOn 1
+   m_Period 0.8
+  }
+  SCR_DestructionMultiPhaseComponent "{55AAFED3CA70E245}" {
+   Enabled 1
+   m_fBaseHealth 1
+   m_bPassDamageToChildren 0
+   m_bDestroyParentWhenDestroyed 0
+  }
+  StreetLampComponent "{55A0954A909C9109}" {
+   "Emissive Color" 1 0.0009 0.0009 1
+  }
+  RplComponent "{585699AC653DD54C}" {
+   Enabled 1
+  }
+ }
+ coords 0 0.22 0
+ angleX -90
+ Color 1 0.0013 0 1
+ LV 8
+ ProjectionMap "{EC6466963924CB38}Common/Textures/bis_klan_A.edds"
+ ClipEV -10
+ Type Spot
+ Radius 20
+ NearPlane 0.31
+ SpotAngle 160
+ VolLightOffset 0.002
+ VolLightIntensity 0.025
+}

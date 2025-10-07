@@ -1,0 +1,68 @@
+GenericEntity : "{37535B53F57D1632}Prefabs/Items/Demining/MineFlags/MineFlag_base.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  GAZ_KeycardComponent "{66869AD9A241A5F4}" {
+   m_AccessLevel 2
+   m_AccessTags {
+    "Level 2"
+   }
+   m_CardDescription "Level 1 access"
+  }
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Enabled 1
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "Level 2 Access Card"
+     Icon "{AA1C41DA46252BB9}Assets/props/ClearanceCard/Data/textures/Material.001_BCR.edds"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.2
+    }
+   }
+  }
+  MeshObject "{5A2CCE4594CABF3B}" {
+   Object "{7775A4B12192B2B9}Assets/props/ClearanceCard/FCCcard.xob"
+  }
+  RigidBody "{5A2CCE4594CABF3D}" {
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{5C7EE70A42E61150}" {
+   Enabled 0
+   m_DestroySpawnObjects {
+    SCR_DebrisSpawnable "{5C7EE709989B2A10}" {
+     m_ModelPrefabs {
+      "{9A49FEF88266C8E5}Assets/Items/Demining/MineFlags/MineFlag_US_01.xob"
+     }
+    }
+   }
+  }
+  SCR_MineFlagComponent "{66869AD9A241A5EB}" {
+   Enabled 0
+  }
+  SCR_PlaceableInventoryItemComponent "{66869AD9A241A614}" {
+   Attributes SCR_ItemAttributeCollection "{66869AD9A241A616}" {
+    ItemDisplayName UIInfo "{66869AD9A241A610}" {
+     Name "Security Clearance 1"
+     Description "level 1 Security"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{66869AD9A241A612}" {
+     Weight 0.1
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 250
+     RestingAdditiveRotationLS 0 0 0
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{66869AD9A241A61E}" {
+      CameraOffset 0 0.15 -0.2
+     }
+    }
+    CommonItemType "NONE"
+    m_Size SLOT_1x1
+    m_SlotType SLOT_ANY
+   }
+  }
+ }
+ coords 108.8 1.001 164.934
+}

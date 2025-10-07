@@ -1,0 +1,126 @@
+$grp GenericEntity {
+ TestBollard1 {
+  components {
+   SCR_TriggerSoundComponent "{668C3C84135E783B}" {
+    Filenames {
+     "{37E2635DE843A93F}Sounds/Bollard/BollardSounds.acp" "{37E2635DE843A93F}Sounds/Bollard/BollardSounds.acp"
+    }
+    Events {
+     SoundEventInfoClass "{668C3C8418A5518D}" {
+     }
+    }
+    OnFrameUpdate 1
+   }
+   GAZ_BollardComponent "{66869AD8E2F69CB3}" {
+    m_SpeedUp 0.3
+    m_SpeedDown 0.4
+   }
+   GAZ_BollardSoundHelper "{668C3C871266B733}" {
+    m_sSoundEventUp "SOUND_BOLLARD_UP"
+    m_sSoundEventDown "SOUND_BOLLARD_DOWN"
+   }
+   MeshObject "{66869AD8C71C2ABC}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8EFF3AE60}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8EAE0CFF6}" {
+   }
+   Hierarchy "{66869AD88938E5E9}" {
+   }
+  }
+  coords 1283.724 37.764 2930.27
+ }
+ ControlPanelMain {
+  components {
+   GAZ_MultiBollardControlPanel "{66869AD8AE5E579E}" {
+    m_BollardNames {
+     "TestBollard1" "TestBollard2" ""
+    }
+    m_RequiredLevel 2
+   }
+   MeshObject "{66869AD8A59A0162}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD90635C3C8}" {
+    ModelGeometry 1
+    Static 1
+   }
+   ActionsManagerComponent "{66869AD91114E846}" {
+    ActionContexts {
+     UserActionContext "{66869AD9101AE45E}" {
+      ContextName "ControlPanel"
+      Position PointInfo "{66869AD9183E61AB}" {
+      }
+      Radius 2
+     }
+    }
+    additionalActions {
+     GAZ_MultiBollardControlAction "{6686A16AB00CD4C4}" {
+      ParentContextList {
+       "ControlPanel"
+      }
+      UIInfo UIInfo "{6686A16AB6725A6F}" {
+       Name "Activate"
+      }
+      m_bLoopAction 0
+      m_bSameVehicleOnly 0
+     }
+    }
+   }
+   RplComponent "{66869AD90B3BABD6}" {
+   }
+   Hierarchy "{66869AD90D327D0F}" {
+   }
+  }
+  coords 1285.598 37.622 2934.599
+ }
+ TestBollard3 {
+  components {
+   GAZ_BollardComponent "{66869AD8E926CDA6}" {
+    m_SpeedUp 1
+    m_SpeedDown 1
+   }
+   MeshObject "{66869AD8CD0E7E9C}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8FD7E7429}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8FB8204EC}" {
+   }
+   Hierarchy "{66869AD88C398474}" {
+   }
+  }
+  coords 1278.935 37.668 2931.082
+ }
+ TestBollard2 {
+  components {
+   GAZ_BollardComponent "{66869AD8E7AD4BBE}" {
+    m_SpeedUp 0.3
+    m_SpeedDown 0.4
+   }
+   MeshObject "{66869AD8CABB0569}" {
+    Object "{A4048C2AA75EF832}Common/Models/Default.xob"
+   }
+   RigidBody "{66869AD8F09F39A1}" {
+    ModelGeometry 1
+    Static 1
+   }
+   RplComponent "{66869AD8F2B15228}" {
+   }
+   Hierarchy "{66869AD88A9B8A32}" {
+   }
+  }
+  coords 1281.248 37.742 2929.903
+ }
+}
+GenericEntity : "{E4C8B13650D1325F}Prefabs/Items/Demining/Card/ClearanceCard_Level2.et" {
+ coords 1281.154 37.487 2936.844
+}
+GenericEntity : "{F1C51AD57EBDA846}Prefabs/Items/Demining/Card/ClearanceCardLevel1.et" {
+ coords 1282.296 37.511 2936.869
+}
